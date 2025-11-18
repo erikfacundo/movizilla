@@ -1,0 +1,15 @@
+{
+  "name": "movizilla",
+  "version": "1.0.0",
+  "description": "Sistema de gestión de viajes y vehículos",
+  "type": "module",
+  "scripts": {
+    "init-firestore": "node firebase/init-firestore.js",
+    "create-users": "node firebase/create-users.js"
+  },
+  "dependencies": {
+    "firebase": "^10.7.1",
+    "firebase-admin": "^12.0.0"
+  }
+}
+
